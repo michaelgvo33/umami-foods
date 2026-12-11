@@ -147,7 +147,6 @@ export class CartService {
     // envia os dados para o banco de dados 
     this.http.post<any>(this.apiPedidosUrl, payloadBancoDados).subscribe({
       next: (resposta) => {
-        console.log('Pedido registrado com sucesso real no MySQL:', resposta);
         this.statusPedido.set('sucesso');
         this.limparCarrinhoAposVenda();
       },

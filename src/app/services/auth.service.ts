@@ -33,7 +33,9 @@ export class AuthService {
 
             // Só libera o login se o e-mail E a senha baterem com o que está no banco
             if (emailBate && senhaBate) {
-              this.usuarioLogado.set(u);
+              // A senha não fica guardada na sessão do navegador
+              const { cliente_senha, senha: _senha, ...usuarioSemSenha } = u;
+              this.usuarioLogado.set(usuarioSemSenha);
               return true; // Encontrou o usuário e autoriza o login
             }
           }

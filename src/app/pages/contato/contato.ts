@@ -149,7 +149,6 @@ export class Contato {
       return;
     }
 
-    console.log('Dados do formulário:', this.form.value);
 
     this.statusEnvio.set('sucesso');
 
