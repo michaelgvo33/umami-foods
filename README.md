@@ -1,59 +1,41 @@
-# UmamiFoods
+# Umami Foods | Versão Desktop
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.0.
+Site de uma loja de comida japonesa, desenvolvido em Angular como parte do Projeto Integrador do curso de Análise e Desenvolvimento de Sistemas no SENAC. Esta é a versão para navegador desktop, que consome a API do projeto mantida no servidor acadêmico.
 
-## Development server
+> A versão mobile, com app em React Native, API própria em Spring Boot e banco MySQL, está em [umami-foods-mobile](https://github.com/michaelgvo33/umami-foods-mobile).
 
-To start a local development server, run:
+## Páginas
 
-```bash
-ng serve
-```
+- **Início**: apresentação da loja e destaques
+- **Produtos**: catálogo com página de detalhe de cada produto
+- **Carrinho**: barra lateral com os itens e pagamento por Pix ou cartão
+- **Login e cadastro** de clientes
+- **Meu perfil**: área protegida, acessível só depois do login
+- **Contato**: formulário e canais de atendimento
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Tecnologias
 
-## Code scaffolding
+- Angular 21 e TypeScript
+- HTML e CSS com componentes reutilizáveis (cabeçalho, rodapé, card de produto, carrinho)
+- Rotas com proteção de acesso (`authGuard`)
+- Serviços para autenticação, carrinho e produtos, consumindo uma API REST
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Como rodar
 
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
+Você precisa de Node.js instalado.
 
 ```bash
-ng build
+npm install
 ```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
 
 ```bash
-ng test
+npm start
 ```
 
-## Running end-to-end tests
+Depois, abra `http://localhost:4200` no navegador.
 
-For end-to-end (e2e) testing, run:
+> A API usada pelo site fica no servidor acadêmico do SENAC. Fora da rede da faculdade, as páginas abrem, mas os dados de produtos e clientes podem não carregar.
 
-```bash
-ng e2e
-```
+---
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Desenvolvido por **Michael Gouveia** · [LinkedIn](https://www.linkedin.com/in/michael-gouveiia/) · [Portfólio](https://michaelgvo33.github.io)
